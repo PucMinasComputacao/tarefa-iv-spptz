@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lewis Hamilton | Legacy</title>
+    <link rel="icon" type="image/png" href="./pictures/HAMILTON-LOGO.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Teko:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'lh-bg': '#0a0a0c',
+                        'lh-purple': '#9333ea',
+                        'lh-purple-glow': 'rgba(147, 51, 234, 0.4)',
+                        'lh-gold': '#d4af37',
+                        'lh-green': '#10b981',
+                        'lh-card': '#16161a'
+                    },
+                    fontFamily: {
+                        sans: ['Rajdhani', 'sans-serif'],
+                        display: ['Teko', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        
+        body {
+            background-color: #0a0a0c;
+            color: #ffffff;
+            font-family: 'Rajdhani', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .header-bg {
+            position: relative;
+            background-image: url('./pictures/LewisHamiltonBackground.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+    </style>
+</head>
+<body class="antialiased relative">
+
+    <nav class="relative z-10 flex justify-between items-center px-8 py-6 border-b border-gray-800 bg-lh-bg/90 backdrop-blur-sm">
+        <div class="font-display text-lh-gold font-bold text-2xl tracking-widest">
+            LH<span class="text-white text-lg">44</span>
+        </div>
+        <div class="hidden md:flex space-x-8 text-xs font-semibold text-gray-400 tracking-widest uppercase">
+            <a href="#" class="hover:text-white transition-colors duration-300">Home</a>
+            <a href="#" class="hover:text-white transition-colors duration-300">Bio</a>
+            <a href="#" class="hover:text-white transition-colors duration-300">Legado</a>
+            <a href="#" class="hover:text-white transition-colors duration-300">Galeria</a>
+            <a href="#" class="hover:text-white transition-colors duration-300">Loja</a>
+            <a href="#" class="hover:text-white transition-colors duration-300">Impacto</a>
+        </div>
+    </nav>
+
+    <header class="header-bg relative w-full min-h-[85vh] flex items-center justify-end px-6 md:px-12 lg:px-20 py-12 overflow-hidden">
+        <img src="./pictures/LewisHamilton.png" alt="Lewis Hamilton" class="absolute z-10 left-[38%] bottom-0 -translate-x-1/2 h-[86vh] max-h-[836px] w-auto object-contain pointer-events-none select-none drop-shadow-[0_0_28px_rgba(0,0,0,0.65)] hidden md:block">
+        <div class="relative z-20 w-full md:w-1/2 lg:w-5/12 md:mr-[20%] lg:mr-[18%] flex flex-col items-center md:items-end text-center md:text-right">
+                <h1 class="font-display text-lh-gold text-6xl md:text-8xl font-black uppercase tracking-tight leading-none">
+                    Lewis
+                </h1>
+                <h2 class="font-display text-lh-purple text-8xl md:text-9xl font-black uppercase tracking-tight leading-none mt-2 text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-lh-purple">
+                    Hamilton
+                </h2>
+                <div class="font-display text-gray-800 text-9xl md:text-[15rem] font-black leading-none -mt-8 md:-mt-16 opacity-40 select-none z-0">
+                    44
+                </div>
+                
+                <p class="text-gray-300 mt-6 text-base md:text-xl uppercase tracking-[0.2em] max-w-md relative z-10">
+                    O maior de todos os tempos.<br>Um legado além da pista.
+                </p>
+                
+                <a href="#legado" class="mt-8 px-8 py-3 rounded-full border border-lh-purple text-lh-purple font-bold tracking-widest text-xs uppercase hover:bg-lh-purple hover:text-white transition-all duration-300 neon-glow-purple relative z-10">
+                    Explore o Legado
+                </a>
+            </div>
+    </header>
+
+    <section class="relative z-10 bg-[#0d0d11] py-20 px-6 border-t border-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <h3 class="font-display text-center text-lh-gold text-2xl md:text-3xl font-bold mb-16 tracking-widest uppercase">
+                Conquistas Lendárias
+            </h3>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <img src="./pictures/heptaCampeao.png" alt="Heptacampeão" class="w-full h-56 object-contain mx-auto drop-shadow-[0_8px_18px_rgba(0,0,0,0.35)] hover:-translate-y-1 hover:scale-105 transition-transform duration-300">
+
+                <img src="./pictures/103vitorias.png" alt="103 vitórias" class="w-full h-56 object-contain mx-auto drop-shadow-[0_8px_18px_rgba(0,0,0,0.35)] hover:-translate-y-1 hover:scale-105 transition-transform duration-300">
+
+                <img src="./pictures/104poles.png" alt="104 poles" class="w-full h-56 object-contain mx-auto drop-shadow-[0_8px_18px_rgba(0,0,0,0.35)] hover:-translate-y-1 hover:scale-105 transition-transform duration-300">
+
+                <img src="./pictures/ativismo.png" alt="Ativismo" class="w-full h-56 object-contain mx-auto drop-shadow-[0_8px_18px_rgba(0,0,0,0.35)] hover:-translate-y-1 hover:scale-105 transition-transform duration-300">
+
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-10 py-0 overflow-hidden min-h-screen">
+        <div class="relative w-full">
+            <img src="./pictures/fundoHistoriaLewis.png" alt="Linha do legado de Lewis Hamilton" class="w-full min-h-screen object-cover block">
+
+            <div class="hidden md:block absolute inset-0 pointer-events-none">
+                <article class="absolute top-[27%] right-1/2 mr-14 lg:mr-20 w-[310px] lg:w-[360px] rounded-lg border border-orange-400/60 bg-[#12131a]/90 p-4 shadow-[0_0_18px_rgba(251,146,60,0.25)]">
+                    <div class="flex items-start gap-3">
+                        <img src="./pictures/f1-hamilton-mclaren-730.jpg" alt="Fase McLaren" class="w-16 h-16 rounded-md object-cover border border-white/20">
+                        <div>
+                            <p class="text-sm font-bold text-white">Era McLaren</p>
+                            <p class="text-xs text-gray-300 leading-tight mt-1">Início meteórico na F1 e primeiro título mundial em 2008.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="absolute top-[44.5%] left-1/2 ml-14 lg:ml-20 w-[310px] lg:w-[360px] rounded-lg border border-emerald-400/60 bg-[#12131a]/90 p-4 shadow-[0_0_18px_rgba(52,211,153,0.25)]">
+                    <div class="flex items-start gap-3">
+                        <img src="./pictures/mercedes-lewis-champion.webp" alt="Início na Mercedes" class="w-16 h-16 rounded-md object-cover border border-white/20">
+                        <div>
+                            <p class="text-sm font-bold text-white">Domínio Mercedes</p>
+                            <p class="text-xs text-gray-300 leading-tight mt-1">Sequência de títulos e recordes que marcaram uma geração.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="absolute top-[62%] right-1/2 mr-14 lg:mr-20 w-[310px] lg:w-[360px] rounded-lg border border-cyan-400/60 bg-[#12131a]/90 p-4 shadow-[0_0_18px_rgba(34,211,238,0.22)]">
+                    <div class="flex items-start gap-3">
+                        <img src="./pictures/lewis-hamilton-ferrari.jpg" alt="Era Ferrari" class="w-16 h-16 rounded-md object-cover border border-white/20">
+                        <div>
+                            <p class="text-sm font-bold text-white">Era Ferrari</p>
+                            <p class="text-xs text-gray-300 leading-tight mt-1">Uma parceria histórica em busca do inédito oitavo título mundial.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="absolute top-[79%] left-1/2 ml-14 lg:ml-20 w-[310px] lg:w-[360px] rounded-lg border border-violet-400/60 bg-[#12131a]/90 p-4 shadow-[0_0_18px_rgba(167,139,250,0.25)]">
+                    <div class="flex items-start gap-3">
+                        <img src="./pictures/hamiltonbrasilia.webp" alt="Legado além das pistas" class="w-16 h-16 rounded-md object-cover border border-white/20">
+                        <div>
+                            <p class="text-sm font-bold text-white">Legado e Ativismo</p>
+                            <p class="text-xs text-gray-300 leading-tight mt-1">Impacto social com Mission 44 e voz ativa por inclusão no esporte.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="md:hidden bg-[#0d0d11] px-4 py-6 space-y-3">
+                <article class="rounded-lg border border-orange-400/60 bg-[#12131a]/90 p-4">
+                    <div class="flex items-start gap-3">
+                        <img src="./pictures/lewisMclaren.jpeg" alt="Fase McLaren" class="w-14 h-14 rounded-md object-cover">
+                        <div>
+                            <p class="text-sm font-bold text-white">McLaren era</p>
+                            <p class="text-xs text-gray-300 leading-tight">Primeiro título mundial e ascensão meteórica.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="rounded-lg border border-emerald-400/60 bg-[#12131a]/90 p-4">
+                    <div class="flex items-start gap-3">
+                        <img src="./pictures/lewisMclaren.jpeg" alt="Início na Mercedes" class="w-14 h-14 rounded-md object-cover">
+                        <div>
+                            <p class="text-sm font-bold text-white">Early Mercedes</p>
+                            <p class="text-xs text-gray-300 leading-tight">Mudança decisiva e nova fase vitoriosa.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="rounded-lg border border-cyan-400/60 bg-[#12131a]/90 p-4">
+                    <div class="flex items-start gap-3">
+                        <img src="./pictures/lewisMclaren.jpeg" alt="Domínio Mercedes" class="w-14 h-14 rounded-md object-cover">
+                        <div>
+                            <p class="text-sm font-bold text-white">Domínio Mercedes</p>
+                            <p class="text-xs text-gray-300 leading-tight">Recordes, poles e hegemonia na era híbrida.</p>
+                        </div>
+                    </div>
+                </article>
+                <article class="rounded-lg border border-violet-400/60 bg-[#12131a]/90 p-4">
+                    <div class="flex items-start gap-3">
+                        <img src="./pictures/lewisMclaren.jpeg" alt="Legado e ativismo" class="w-14 h-14 rounded-md object-cover">
+                        <div>
+                            <p class="text-sm font-bold text-white">Legado e ativismo</p>
+                            <p class="text-xs text-gray-300 leading-tight">Impacto social e voz por diversidade no esporte.</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-lh-bg py-12 flex flex-col items-center">
+        <div class="text-3xl text-white opacity-80 mb-6 italic font-serif tracking-widest">
+            Lewis Hamilton
+        </div>
+        <div class="flex space-x-4 text-xs text-gray-500 uppercase tracking-widest">
+            <a href="#" class="hover:text-lh-purple">Home</a>
+            <span>|</span>
+            <a href="#" class="hover:text-lh-purple">Legado</a>
+            <span>|</span>
+            <a href="#" class="hover:text-lh-purple">Impacto</a>
+        </div>
+    </footer>
+
+</body>
+</html>
